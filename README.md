@@ -23,9 +23,8 @@ In the destination repository, select **GitHub Actions** as the source in **Sett
 
 Each build loads the three newest articles from the [Medium RSS feed](https://medium.com/feed/piratechain) into the published homepage. Opening `index.html` directly shows a link to the publication. If the feed is unavailable, a scheduled run keeps the current deployment and a push or manual run can still publish the site with the direct Medium link.
 
-GitHub automatically disables scheduled workflows in public repositories after 60 days without repository activity. To resume automatic refreshes, re-enable **Publish static site** in the repository’s Actions tab.
+Each run renews the workflow’s active status through the GitHub API so the daily refresh can continue during periods of repository inactivity. If an administrator disables the workflow, re-enable **Publish static site** in the repository’s Actions tab to resume automatic refreshes.
 
 The GitHub Pages URL `https://xkosiusx.github.io/piratechain.com/` is used in canonical URLs, social metadata, `robots.txt`, `sitemap.xml` and `llms.txt`. Update those values when the repository or public domain changes. Before a domain cutover, map individual archive URLs for WordPress posts that have moved to Medium. The included `/blog/` redirect opens the Medium publication.
 
 The site uses the upstream 0BSD license. Fonts, icons and Stashi art retain their bundled notices.
-
