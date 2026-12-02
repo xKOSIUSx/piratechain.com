@@ -1,0 +1,47 @@
+name: Publish static site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage public files
+        run: |
+          mkdir _site
+          cp index.html varrr.html robots.txt sitemap.xml llms.txt .nojekyll _site/
+          cp -r assets about wallets mining exchanges community team crowdfunding faq resources projects roadmap v-arrr blog whitepaper discord _site/
+      - name: Load the latest Medium articles
+        shell: pwsh
+        run: ./.github/scripts/update-medium.ps1 -Homepage _site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+

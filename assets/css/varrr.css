@@ -1,0 +1,75 @@
+.varrr-intro .hero-layout { min-height: min(34rem, 67vw); }
+.varrr-inline { color: var(--gold); text-decoration: underline; text-underline-offset: .22em; }
+
+.supply-bar {
+  display: grid;
+  grid-template-columns: 94fr 5fr 1fr;
+  height: .7rem;
+  margin-block: 1.15rem .85rem;
+  overflow: hidden;
+  border-radius: .35rem;
+}
+.supply-bar span:first-child { background: var(--gold); }
+.supply-bar span:nth-child(2) { background: #7d6962; }
+.supply-bar span:last-child { background: var(--muted); }
+.supply-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.supply-list dt,
+.varrr-details dt { color: var(--muted); }
+.supply-list dd,
+.varrr-details dd { margin: .15rem 0 0; font-weight: 700; }
+.supply-list dd span { margin-left: .35rem; color: var(--gold); font-size: .88rem; }
+
+.reward-table { width: 100%; margin-top: .75rem; border-collapse: collapse; text-align: left; }
+.reward-table th,
+.reward-table td { padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.reward-table th { font-weight: 500; }
+.reward-table th:last-child,
+.reward-table td { text-align: right; }
+.reward-table thead { color: var(--muted); }
+.reward-table td { color: var(--gold); white-space: nowrap; padding-left: .45rem; }
+.varrr-details { display: grid; gap: .5rem; margin-top: .75rem; }
+.varrr-details > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: .5rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid var(--line);
+}
+.varrr-details dd { margin: 0; overflow-wrap: anywhere; }
+.varrr-page code { font-family: var(--mono); }
+
+.reserve-steps {
+  display: grid;
+  gap: .45rem;
+  padding-left: 1.35rem;
+  margin-block: .85rem 1rem;
+  color: var(--muted);
+}
+.reserve-steps li::marker { color: var(--gold); }
+.reserve-command {
+  margin-bottom: 1rem;
+  padding: clamp(.85rem, 2vw, 1.25rem);
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  background: var(--bg);
+}
+.reserve-command code {
+  display: block;
+  margin-bottom: .75rem;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+  font-size: .9rem;
+}
+
+@media (max-width: 35rem) {
+  .supply-list { grid-template-columns: 1fr; }
+  .supply-list > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .6rem;
+    padding-bottom: .4rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .supply-list dd { flex: none; }
+}

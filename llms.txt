@@ -1,0 +1,10 @@
+# Pirate Chain
+
+> Pirate Chain (ARRR) is open source digital cash built on a shielded ledger.
+
+- [Pirate Chain](https://xkosiusx.github.io/piratechain.com/): Technology, wallets, exchanges, mining, community resources and FAQ.
+- [vARRR](https://xkosiusx.github.io/piratechain.com/varrr.html): The Verus network, launch details and instructions for verifying the ARRR reserve.
+- [Pirate Chain Blog](https://medium.com/piratechain): Project articles and updates.
+- [Pirate Chain Explorer](https://explorer.piratechain.com/stats/): Network statistics.
+- [PirateNetwork on GitHub](https://github.com/PirateNetwork): Project code, documentation and official releases.
+

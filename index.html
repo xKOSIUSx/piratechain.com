@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pirate Chain | Money made private</title>
+  <meta name="description" content="Pirate Chain (ARRR) is open source digital cash with shielded payments. Get a wallet, explore the network, and join the community.">
+  <meta name="theme-color" content="#171722">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pirate Chain">
+  <meta property="og:title" content="Pirate Chain | Money made private">
+  <meta property="og:description" content="Open source digital cash with shielded payments.">
+  <meta property="og:url" content="https://xkosiusx.github.io/piratechain.com/">
+  <meta property="og:image" content="https://xkosiusx.github.io/piratechain.com/assets/img/social/pirate-chain-logo-url-no-background.png">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="807">
+  <meta property="og:image:alt" content="Gold Pirate Chain P inside a ring with piratechain.com.">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://xkosiusx.github.io/piratechain.com/">
+  <link rel="icon" href="assets/img/pirate-p.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/redesign.css">
+  <script defer src="assets/js/motion.js"></script>
+  <script defer src="assets/js/mining-calculator.js"></script>
+  <script defer src="assets/js/wallet-releases.js"></script>
+  <script defer src="assets/js/redesign.js"></script>
+</head>
+<body class="redesign" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="index.html#top" aria-label="Pirate Chain home">
+        <img src="assets/img/pirate-p.svg" width="32" height="32" alt="">
+        <span>Pirate Chain</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">Technology</a><a href="#wallets">Wallets</a><a href="#exchanges">Get ARRR</a>
+        <a href="#mining">Mining</a><a href="#community">Community</a><a href="#crowdfunding">Donate</a><a href="https://medium.com/piratechain">Blog</a>
+      </nav>
+      <a class="button button-outline header-action" href="#stashi">Get a wallet</a>
+      <details class="mobile-menu">
+        <summary>Menu <span aria-hidden="true"></span></summary>
+        <nav aria-label="Main navigation">
+          <a href="#about">Technology</a><a href="#wallets">Wallets</a><a href="#exchanges">Get ARRR</a>
+          <a href="#mining">Mining</a><a href="#community">Community</a><a href="#crowdfunding">Donate</a><a href="https://medium.com/piratechain">Blog</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="kicker hero-kicker"><span aria-hidden="true"></span> Peer-to-peer digital cash</p>
+          <h1 id="hero-title">Money made<br><em>private.</em></h1>
+          <p class="hero-description">Pirate Chain (ARRR) is an open source payment network that keeps the sender, recipient and amount of everyday transfers off the public ledger.</p>
+          <div class="button-row">
+            <a class="button button-gold" href="#stashi">Download a wallet</a>
+            <a class="button button-outline" href="#exchanges">Get ARRR</a>
+          </div>
+        </div>
+        <div class="hero-visual" id="hero-motion">
+          <div class="orbit orbit-outer"></div><div class="orbit orbit-mid"></div><div class="orbit orbit-inner"></div>
+          <div class="orbit-tracer"><span></span></div>
+          <div class="hero-mark-frame"><img src="assets/img/pirate-p.svg" alt="" fetchpriority="high"></div>
+          <span class="hero-gridline gridline-h"></span><span class="hero-gridline gridline-v"></span>
+          <button type="button" class="motion-hit-area" data-motion-control="logo" aria-controls="hero-motion" aria-label="Pause logo animation" hidden></button>
+        </div>
+      </div>
+      <dl class="shell facts">
+        <div><dt>Privacy</dt><dd>Shielded by default</dd></div>
+        <div><dt>Consensus</dt><dd>Proof of work + dPoW</dd></div>
+        <div><dt>Maximum supply</dt><dd>200 million ARRR</dd></div>
+        <div><dt>Fair launch</dt><dd>No premine or ICO</dd></div>
+      </dl>
+    </section>
+
+    <section class="shell band" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <div><p class="kicker">Technology</p><h2 id="about-title">A shielded ledger.</h2></div>
+        <p>Financial privacy gives people control over who can see what they earn, hold and spend. Pirate Chain makes that privacy part of the payment protocol.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="card">
+          <img class="card-icon" src="assets/img/technology/private-payments.svg" width="48" height="48" alt="" loading="lazy">
+          <h3>Private payments</h3>
+          <p>Peer-to-peer payments use shielded addresses. Zero-knowledge proofs (zk-SNARKs) let the network verify a payment without publishing its sender, recipient or amount.</p>
+        </article>
+        <article class="card">
+          <img class="card-icon" src="assets/img/technology/proof-of-work.svg" width="48" height="48" alt="" loading="lazy">
+          <h3>Secured by work</h3>
+          <p>Equihash miners secure Pirate Chain. Delayed Proof of Work (dPoW) notary nodes finalize blocks at checkpoints.</p>
+        </article>
+        <article class="card">
+          <img class="card-icon" src="assets/img/technology/open-source.svg" width="48" height="48" alt="" loading="lazy">
+          <h3>Open to everyone</h3>
+          <p>Pirate Chain launched in 2018 with no founders’ fee or developer tax. The code is open source, and anyone can run a node or contribute.</p>
+        </article>
+      </div>
+      <div class="network-panel" id="network">
+        <figure class="network-visual" id="network-motion">
+          <svg class="network-diagram" viewBox="0 0 500 260" role="img" aria-labelledby="network-visual-title network-visual-desc">
+            <title id="network-visual-title">Shielded peer-to-peer network</title>
+            <desc id="network-visual-desc">Six padlocks connect to a central shield marked with the Pirate Chain P. This is an illustration of shielded transfers.</desc>
+            <defs>
+              <symbol id="network-padlock" viewBox="0 0 26 34">
+                <path d="M5 15V10a8 8 0 0 1 16 0v5" fill="none" stroke="var(--gold)" stroke-width="1.5"/>
+                <rect x="2" y="15" width="22" height="17" rx="1" fill="var(--band)" stroke="var(--gold)" stroke-width="1.5"/>
+                <circle cx="13" cy="23" r="1.5" fill="var(--gold)"/>
+              </symbol>
+              <linearGradient id="network-shield-fill" x2="0.5" y2="1">
+                <stop stop-color="#30303f"/>
+                <stop offset="1" stop-color="#171722"/>
+              </linearGradient>
+              <path id="network-path-up" d="M38 193H94L172 130H328L406 67H462" pathLength="100"/>
+              <path id="network-path-center" d="M38 130H462" pathLength="100"/>
+              <path id="network-path-down" d="M38 67H94L172 130H328L406 193H462" pathLength="100"/>
+            </defs>
+            <g class="network-tracks">
+              <use href="#network-path-up"/>
+              <use href="#network-path-center"/>
+              <use href="#network-path-down"/>
+            </g>
+            <g class="network-signals">
+              <use class="network-signal" href="#network-path-up"/>
+              <use class="network-signal" href="#network-path-center"/>
+              <use class="network-signal" href="#network-path-down"/>
+            </g>
+            <use href="#network-padlock" x="83" y="53" width="22" height="28"/>
+            <use href="#network-padlock" x="83" y="179" width="22" height="28"/>
+            <use href="#network-padlock" x="395" y="53" width="22" height="28"/>
+            <use href="#network-padlock" x="395" y="179" width="22" height="28"/>
+            <use href="#network-padlock" x="27" y="116" width="22" height="28"/>
+            <use href="#network-padlock" x="451" y="116" width="22" height="28"/>
+            <path d="M250 85l36 14v25c0 25-18 42-36 53-18-11-36-28-36-53V99z" fill="url(#network-shield-fill)" stroke="var(--gold)" stroke-width="2"/>
+            <image href="assets/img/pirate-p.svg" x="231" y="108" width="38" height="38"/>
+          </svg>
+          <button type="button" class="motion-hit-area" data-motion-control="network" aria-controls="network-motion" aria-label="Pause network animation" hidden></button>
+          <figcaption class="network-caption">A shielded transfer, illustrated</figcaption>
+        </figure>
+        <div class="network-copy">
+          <h3>Shielded by default.</h3>
+          <p>Peers relay and verify a payment using a zero-knowledge proof. The sender, recipient and amount stay off the public ledger.</p>
+        </div>
+      </div>
+      <div class="network-links">
+        <a href="https://github.com/PirateNetwork/pirate-docs/blob/master/assets/whitepaper/Pirate_Chain_White_Paper.pdf">White paper</a>
+        <a href="https://explorer.piratechain.com/">Block explorer</a>
+        <a href="https://explorer.piratechain.com/stats/">Network statistics</a>
+        <a href="https://github.com/PirateNetwork/pirate">Source code</a>
+      </div>
+      <article id="what-is-pirate-chain">
+        <a class="card explainer-card" href="https://www.youtube.com/watch?v=f_pTG0iZsa0" aria-labelledby="explainer-title explainer-action">
+          <span class="explainer-poster" aria-hidden="true">
+            <img src="assets/img/pirate-p.svg" width="56" height="56" alt="" loading="lazy">
+            <span class="explainer-play"></span>
+          </span>
+          <div class="explainer-copy">
+            <h3 id="explainer-title">What is Pirate Chain?</h3>
+            <p>An introduction to ARRR, shielded payments, and why financial privacy matters.</p>
+            <span id="explainer-action" class="explainer-action">Watch on YouTube</span>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <section class="full-band" id="wallets" aria-labelledby="wallets-title">
+      <div class="shell band">
+        <div class="section-head">
+          <div><p class="kicker">Wallets</p><h2 id="wallets-title">Keep your own keys.</h2></div>
+          <p>Choose a light wallet for everyday payments or run a full node to verify the chain yourself.</p>
+        </div>
+        <article class="wallet-spotlight" id="stashi">
+          <div class="wallet-copy">
+            <p class="kicker">Desktop and mobile</p>
+            <h3>Stashi Wallet</h3>
+            <p>Send and receive ARRR without downloading the full chain. Stashi keeps your keys on your device and uses Supernova Sync to get you started.</p>
+            <div class="button-row">
+              <a class="button button-gold" href="https://github.com/PirateNetwork/Stashi-Wallet/releases/latest">GitHub release</a>
+              <a class="button button-outline" href="https://play.google.com/store/apps/details?id=com.pirate.wallet">Google Play</a>
+            </div>
+            <div class="inline-links">
+              <a href="https://piratenetwork.github.io/Stashi-Wallet/">User guide</a>
+            </div>
+            <details class="release-picker" data-release="stashi" hidden>
+              <summary>Find files by platform</summary>
+              <div class="release-files" data-release-files aria-live="polite"></div>
+            </details>
+          </div>
+          <div class="wallet-art" aria-hidden="true">
+            <img src="assets/img/stashi/stashi-gold-scene.svg" width="520" height="400" alt="" loading="lazy">
+          </div>
+        </article>
+        <div class="tech-grid core-wallets">
+          <article class="card" id="treasure-chest">
+            <img class="card-icon" src="assets/img/wallets/treasure-chest-gold.svg" width="60" height="60" alt="" loading="lazy">
+            <h3>Treasure Chest</h3>
+            <p>Full-node desktop wallet for Windows, macOS and Linux. It downloads and verifies the blockchain locally.</p>
+            <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/latest">GitHub release</a>
+            <details class="release-picker" data-release="treasureChest" hidden>
+              <summary>Find files by platform</summary>
+              <div class="release-files" data-release-files aria-live="polite"></div>
+            </details>
+          </article>
+          <article class="card" id="cli-wallet">
+            <img class="card-icon" src="assets/img/wallets/cli-gold.svg" width="60" height="60" alt="" loading="lazy">
+            <h3>CLI / Node</h3>
+            <p>Run a Pirate Chain node and manage it from the command line.</p>
+            <a class="text-link" href="https://github.com/PirateNetwork/pirate/releases/latest">GitHub release</a>
+            <details class="release-picker" data-release="cli" hidden>
+              <summary>Find files by platform</summary>
+              <div class="release-files" data-release-files aria-live="polite"></div>
+            </details>
+          </article>
+          <article class="card" id="paper-wallet">
+            <img class="card-icon" src="assets/img/wallets/paper-wallet-gold.svg" width="60" height="60" alt="" loading="lazy">
+            <h3>Paper Wallet</h3>
+            <p>Generate a Sapling address and its keys offline for physical storage.</p>
+            <a class="text-link" href="https://github.com/PirateNetwork/piratepaperwallet">Tool and instructions</a>
+          </article>
+        </div>
+        <article class="card edge-wallet" aria-labelledby="edge-title">
+          <div>
+            <h3 id="edge-title">Edge Wallet</h3>
+            <p>The main mobile alternative to Stashi, especially on iOS. Edge is developed and supported independently.</p>
+          </div>
+          <div class="button-row">
+            <a class="button button-outline" href="https://apps.apple.com/app/id1344400091">Download for iOS</a>
+            <a class="text-link" href="https://edge.app/get-started/">Android and setup</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell band" id="exchanges" aria-labelledby="exchanges-title">
+      <div class="section-head">
+        <div><p class="kicker">Get ARRR</p><h2 id="exchanges-title">Exchange ARRR.</h2></div>
+        <p>Swap across chains or browse independent markets for trading pairs. Check whether deposits and withdrawals are open before trading.</p>
+      </div>
+      <div class="split">
+        <article class="card card-large">
+          <h3>Peer-to-peer swaps</h3>
+          <p>Atomic swaps let two wallets exchange assets directly across chains. Pirate Chain supports ARRR–LTC swaps through compatible software.</p>
+          <a class="text-link" href="https://gleec.com/komodo/wallet/">Gleec Wallet</a>
+          <a class="text-link" href="https://piratenetwork.github.io/Stashi-Wallet/">Stashi documentation</a>
+        </article>
+        <article class="card card-large">
+          <h3>Third-party exchanges</h3>
+          <p>Listings and trading pairs can change. Exchanges are independently operated and may hold funds while you trade.</p>
+          <a class="text-link" href="https://www.coingecko.com/en/coins/pirate-chain#markets">See ARRR markets on CoinGecko</a>
+          <a class="text-link" href="https://coinmarketcap.com/currencies/pirate-chain/#Markets">See ARRR markets on CoinMarketCap</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="full-band mining-band" id="mining" aria-labelledby="mining-title">
+      <div class="shell band">
+        <div class="section-head">
+          <div><p class="kicker">Mining</p><h2 id="mining-title">Help secure the network.</h2></div>
+          <p>Mine ARRR with hardware that supports Equihash (200,9). Compare pool fees, payout rules and recent activity before choosing a pool.</p>
+        </div>
+        <div class="split mining-grid">
+          <article class="card card-large">
+            <h3>Mining pools</h3>
+            <ul class="pool-list">
+              <li><a class="pool-link" href="https://www.mining-dutch.nl/pools/pirate.php"><strong>Mining Dutch</strong><span>mining-dutch.nl</span></a></li>
+              <li><a class="pool-link" href="https://coolmine.top/?coin=1"><strong>Coolmine</strong><span>coolmine.top</span></a></li>
+              <li><a class="pool-link" href="https://zpool.ca/"><strong>zpool</strong><span>zpool.ca</span></a></li>
+            </ul>
+            <a class="button button-outline" href="https://equihash.com/pools?coin=piratechain">Compare mining pools</a>
+          </article>
+          <article class="card card-large">
+            <h3>Mining calculator</h3>
+            <p id="calculator-note">Use current <a href="https://explorer.piratechain.com/stats/" target="_blank" rel="noopener">network statistics <span class="new-tab-note">(opens in a new tab)</span></a> to estimate daily rewards before electricity costs or pool fees.</p>
+            <form class="mining-form" id="mining-calculator" aria-describedby="calculator-note" hidden>
+              <div class="mining-fields">
+                <label>Your hashrate (kSol/s)<input name="miner" type="number" min="0.001" max="1000000000000" step="any" inputmode="decimal" required></label>
+                <label>Network hashrate (kSol/s)<input name="network" type="number" min="0.001" max="1000000000000" step="any" inputmode="decimal" required></label>
+                <label>Block reward (ARRR)<input name="reward" type="number" min="0.00000001" max="200000000" step="any" inputmode="decimal" required></label>
+              </div>
+              <div class="calc-action">
+                <button class="button button-outline" type="submit">Estimate reward</button>
+                <output aria-live="polite"></output>
+              </div>
+            </form>
+            <noscript><p>Enable JavaScript to calculate an estimate on this page.</p></noscript>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell band" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div><p class="kicker">Ecosystem</p><h2 id="projects-title">Use ARRR.</h2></div>
+        <p>Find merchants that accept private payments, integrate payments into your store, or explore ARRR on Verus.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="card"><h3>ARRRmada</h3><p>Find stores, makers and services that accept ARRR.</p><a class="text-link" href="https://arrrmada.com/">Merchant directory</a></article>
+        <article class="card"><h3>Pirate BTCPay</h3><p>Accept ARRR in your online store with the open source BTCPay integration.</p><a class="text-link" href="https://github.com/PirateNetwork/pirate-btcpay">Project on GitHub</a></article>
+        <article class="card"><h3>vARRR</h3><p>Explore the independent Verus chain backed 1:1 by ARRR.</p><a class="text-link" href="varrr.html">About vARRR</a></article>
+      </div>
+    </section>
+
+    <section class="full-band" id="publications" aria-labelledby="publications-title">
+      <div class="shell band">
+        <div class="section-head">
+          <div><p class="kicker">Blog</p><h2 id="publications-title">Pirate Chain news.</h2></div>
+          <a class="button button-outline" href="https://medium.com/piratechain">Read the blog on Medium</a>
+        </div>
+        <!-- medium-articles -->
+      </div>
+    </section>
+
+    <section class="shell band" id="community" aria-labelledby="community-title">
+      <div class="section-head">
+        <div><p class="kicker">Community</p><h2 id="community-title">Build with Pirate Chain.</h2></div>
+        <p>Get wallet support, meet contributors and follow the project’s development.</p>
+      </div>
+      <div class="community-grid">
+        <article class="card card-large conversation-card" aria-labelledby="conversation-title">
+          <h3 id="conversation-title">Join the conversation</h3>
+          <ul class="channel-list">
+            <li>
+              <a class="channel-link" href="https://discord.com/invite/sqrCJce">
+                <img class="channel-logo" src="assets/img/icons/discord.svg" width="24" height="24" alt="" loading="lazy">
+                <span class="channel-copy"><strong>Discord</strong><span>Wallet help and discussion</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel-link" href="https://t.me/piratechain">
+                <img class="channel-logo" src="assets/img/icons/telegram.svg" width="24" height="24" alt="" loading="lazy">
+                <span class="channel-copy"><strong>Telegram</strong><span>Community chat</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel-link" href="https://x.com/PirateChain">
+                <img class="channel-logo" src="assets/img/icons/x-twitter.svg" width="24" height="24" alt="" loading="lazy">
+                <span class="channel-copy"><strong>X / Twitter</strong><span>News and announcements</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="channel-link" href="https://www.youtube.com/@PirateChain">
+                <img class="channel-logo" src="assets/img/icons/youtube-play.svg" width="24" height="24" alt="" loading="lazy">
+                <span class="channel-copy"><strong>YouTube</strong><span>Tutorials and podcasts</span></span>
+              </a>
+            </li>
+          </ul>
+        </article>
+        <article class="card card-large" id="resources"><h3>Contribute and learn</h3>
+          <ul class="link-list resource-list">
+            <li><a href="https://github.com/PirateNetwork">GitHub</a></li>
+            <li><a href="https://github.com/PirateNetwork/pirate-docs">Documentation</a></li>
+            <li><a href="https://github.com/PirateNetwork/mediakit">Brand assets</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#team">Team and support</a></li>
+            <li><a href="#crowdfunding">Donate</a></li>
+          </ul>
+        </article>
+      </div>
+      <div class="split community-notes">
+        <article id="team"><h3>Team and support</h3><p>Core development, wallet engineering, business and community work are led by contributors. Reach the team through <a href="https://discord.com/invite/sqrCJce">Discord</a> and report technical issues on <a href="https://github.com/PirateNetwork">GitHub</a>.</p></article>
+        <article id="roadmap"><h3>Roadmap</h3><p>Follow development of the core node and Stashi in their public repositories. Project updates and funding announcements are published on <a href="https://medium.com/piratechain">Medium</a>.</p></article>
+      </div>
+    </section>
+
+    <section class="full-band" id="crowdfunding" aria-labelledby="donations-title">
+      <div class="shell donation-layout">
+        <header class="donation-heading">
+          <p class="kicker">Donations</p>
+          <h2 id="donations-title">Support Pirate Chain.</h2>
+        </header>
+        <div class="donation-content">
+          <div class="stablecoin-note" data-donation-network-guide>
+            <h3>USDT / USDC</h3>
+            <p><strong>USDT:</strong> Use the Ethereum, BNB Smart Chain, Solana or Tron address below.</p>
+            <p><strong>USDC:</strong> Use the Ethereum, BNB Smart Chain or Solana address below. Check the bridged token variant when sending on BNB Smart Chain.</p>
+            <p>Please select the correct asset and network before sending your donation.</p>
+          </div>
+          <div class="donation-picker" data-donation-picker hidden>
+            <div class="donation-field">
+              <span id="donation-currency-label">Currency</span>
+              <details class="donation-currency" data-donation-currency>
+                <summary class="donation-select" aria-labelledby="donation-currency-label donation-currency-value">
+                  <span id="donation-currency-value"></span>
+                </summary>
+                <div class="donation-options" role="group" aria-label="Currencies"></div>
+              </details>
+            </div>
+            <label class="donation-field donation-network-field" for="donation-network" data-donation-network-field hidden>Network
+              <select class="donation-select" id="donation-network" aria-controls="donation-addresses"></select>
+            </label>
+          </div>
+          <ul class="donation-list" id="donation-addresses" aria-label="Donation addresses">
+            <li class="donation-row" data-donation-asset="ARRR">
+              <div class="donation-row-head">
+                <div class="donation-asset">
+                <span class="donation-asset-logo donation-p-badge"><img src="assets/img/pirate-p.svg" width="14" height="14" alt="" loading="lazy"></span>
+                  <div><strong>ARRR</strong><span>Pirate Chain</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy ARRR donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">pirate1gnakevaf7kv2rpcjssahj9uql2juf7kacqra0ynf6j47wsk67evme0f6y0t2r2fl55dqxpktjch</code>
+            </li>
+            <li class="donation-row" data-donation-asset="BTC">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/btc.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>BTC</strong><span>Bitcoin</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy BTC donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">1FjobTw34LBC7CvXgSmAtaX28ihERK8UtM</code>
+            </li>
+            <li class="donation-row" data-donation-asset="ETH">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/eth.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>ETH</strong><span>Ethereum</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy ETH donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">0xAB14D4253fFbCE1d7BDb1899700b50eaCA8E701c</code>
+            </li>
+            <li class="donation-row" data-donation-asset="BNB">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/bnb.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>BNB</strong><span>Binance Smart Chain</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy BNB donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">0x8c084B545A9ef4e25e86a24dDa259Bd87Aa30547</code>
+            </li>
+            <li class="donation-row" data-donation-asset="XRP">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/xrp.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>XRP</strong><span>Ripple</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy XRP donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">rHpFCZCqmyJZDkEoyDQ4Mqv27rEdqGyr13</code>
+            </li>
+            <li class="donation-row" data-donation-asset="SOL">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/sol.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>SOL</strong><span>Solana</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy SOL donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">C37eVgw3v99VEmwiLzXqffumQaf83LG5o4yCFzNr98La</code>
+            </li>
+            <li class="donation-row" data-donation-asset="TRX">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/trx.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>TRX</strong><span>Tron</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy TRX donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">TFvRqVSf45Vxv2WQEdwK3Sgy6HQwKpEPEp</code>
+            </li>
+            <li class="donation-row" data-donation-asset="LTC">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/ltc.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>LTC</strong><span>Litecoin</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy LTC donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">ltc1qrmtwjshqu2s53z63eetcgpn27c0umxvxh5t4lw7qvm77xzxu4n8sdjnn35</code>
+            </li>
+            <li class="donation-row" data-donation-asset="HYPE">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/hype.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>HYPE</strong><span>HyperEVM</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy HYPE donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">0x8c084B545A9ef4e25e86a24dDa259Bd87Aa30547</code>
+            </li>
+            <li class="donation-row" data-donation-asset="RUNE">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/rune.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>RUNE</strong><span>THORChain</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy RUNE donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">thor1jdakvdq5ay8egw0ruejjejrzll2m8ert24x73e</code>
+            </li>
+            <li class="donation-row" data-donation-asset="ZEC">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/zec.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>ZEC</strong><span>Zcash</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy ZEC donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">u15udcnkyw3eyqc3d068js0wxg7v05fmj3qjc0sh287lpn4sf8m7466tp9899suzdsed9aph6n5c6wkra76umuenmqmwl52mk7dvqv4k5l</code>
+            </li>
+            <li class="donation-row" data-donation-asset="XMR">
+              <div class="donation-row-head">
+                <div class="donation-asset"><img class="donation-asset-logo" src="assets/img/donations/xmr.svg" width="32" height="32" alt="" loading="lazy">
+                  <div><strong>XMR</strong><span>Monero</span></div>
+                </div>
+                <button class="copy-action" type="button" aria-label="Copy XMR donation address" data-copy-donation hidden>Copy</button>
+              </div>
+              <code class="donation-value">42AUA5KnPJhenrsTfpteerHdVsrbLx23GTcggTCoUiP4AWTw32X3v3s1U96EGRzKMWQ1yMCsHcQiTPJpcMuv9iPoPDfzfKc</code>
+            </li>
+          </ul>
+          <p class="donation-hint" data-donation-variant hidden>Check the bridged token variant when sending USDC on BNB Smart Chain.</p>
+          <p class="donation-hint" data-donation-hint hidden>Check and confirm the asset and network before sending. Select the address to copy it.</p>
+          <p class="donation-fundraiser">Help fund development and community initiatives. Read about the <a class="donation-campaign" href="https://medium.com/piratechain/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges-fb8a74408825">current fundraiser on Medium</a>.</p>
+          <p class="donation-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="full-band" id="faq" aria-labelledby="faq-title">
+      <div class="shell band faq-layout">
+        <div><p class="kicker">FAQ</p><h2 id="faq-title">Common questions.</h2></div>
+        <div class="faq-list">
+          <details>
+            <summary>What is ARRR?</summary>
+            <div class="faq-answer">
+              <div>
+                <p>ARRR is the native coin of Pirate Chain. It is used for payments and issued to miners as block rewards.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>What does a shielded payment hide?</summary>
+            <div class="faq-answer">
+              <div>
+                <p>Shielded peer-to-peer payments keep the sender, recipient and amount out of the public record. The chain still records information used to verify and confirm the transaction.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>Which wallet should I use?</summary>
+            <div class="faq-answer">
+              <div>
+                <p>Use <a href="#stashi">Stashi</a> for a light wallet across desktop and mobile. Use <a href="#treasure-chest">Treasure Chest</a> if you want to run a full node with a desktop interface.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>How can I verify a download?</summary>
+            <div class="faq-answer">
+              <div>
+                <p>Use the project’s GitHub release page. Follow its verification instructions and check the signatures or checksums provided for the file you downloaded.</p>
+              </div>
+            </div>
+          </details>
+          <details>
+            <summary>Where can I get support?</summary>
+            <div class="faq-answer">
+              <div>
+                <p>Ask for help on <a href="https://discord.com/invite/sqrCJce">Discord</a> or on <a href="https://t.me/piratechain">Telegram</a>. Keep your recovery phrase and private keys to yourself.</p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <div class="footer-brand">
+        <a class="brand" href="index.html#top"><img src="assets/img/pirate-p.svg" width="28" height="28" alt=""> Pirate Chain</a>
+        <p>Open source digital cash since 2018.</p>
+      </div>
+      <nav aria-label="Footer"><a href="#crowdfunding">Donate</a><a href="#faq">FAQ</a><a href="varrr.html">vARRR</a><a href="https://explorer.piratechain.com/">Explorer</a><a href="https://github.com/PirateNetwork">GitHub</a><a href="https://medium.com/piratechain">Blog</a></nav>
+    </div>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">&#8593;</span></a>
+</body>
+</html>
+
