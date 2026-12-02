@@ -2,13 +2,17 @@
 
 This is the new official Pirate Chain website for [piratechain.com](https://piratechain.com/).
 
-From the repository root, serve the site over HTTP:
+[Open the live GitHub Pages preview](https://xkosiusx.github.io/piratechain.com/).
+
+## Local preview
+
+Download or clone the repository. With Python 3 installed, run this command from the repository root.
 
 ```sh
 python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Open [the local homepage](http://127.0.0.1:4173/).
+On Windows, use `py -3` in place of `python3`. Once the server is running, enter `http://127.0.0.1:4173/` in your browser.
 
 ## Edit content
 
