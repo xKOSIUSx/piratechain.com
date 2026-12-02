@@ -4,9 +4,13 @@ This is the new official Pirate Chain website for [piratechain.com](https://pira
 
 [Open the live GitHub Pages preview](https://xkosiusx.github.io/piratechain.com/).
 
+## Contributing
+
+Anyone can contribute. Fork the repository, make your changes, and open a pull request against `main`. To report a bug or suggest an improvement, [open an issue](https://github.com/xKOSIUSx/piratechain.com/issues/new).
+
 ## Local preview
 
-Download or clone the repository. With Python 3 installed, run this command from the repository root.
+For a quick check, download or clone the repository and open `index.html` in your browser. To preview the site over HTTP, run this command from the repository root with Python 3 installed.
 
 ```sh
 python3 -m http.server 4173 --bind 127.0.0.1
@@ -31,4 +35,6 @@ Each run renews the workflow’s active status through the GitHub API so the dai
 
 The GitHub Pages URL `https://xkosiusx.github.io/piratechain.com/` is used in canonical URLs, social metadata, `robots.txt`, `sitemap.xml` and `llms.txt`. Update those values when the repository or public domain changes. Before a domain cutover, map individual archive URLs for WordPress posts that have moved to Medium. The included `/blog/` redirect opens the Medium publication.
 
-The site uses the upstream 0BSD license. Fonts, icons and Stashi art retain their bundled notices.
+## License
+
+The website code uses the [0BSD license](LICENSE). Fonts, icons and Stashi art retain their bundled notices.
