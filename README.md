@@ -1,6 +1,6 @@
 # Pirate Chain website
 
-A static HTML, CSS and JavaScript redesign of [pirate.black](https://github.com/s-ftf/pirate.black). It reuses the site's Stashi artwork and vARRR page. The P mark and social preview come from the supplied Pirate Chain media folder. Copy and resource links draw from [piratechain.com](https://piratechain.com/) and its [Canvas brand guide](https://piratechain.com/canvas/).
+This is the new official Pirate Chain website for [piratechain.com](https://piratechain.com/).
 
 From the repository root, serve the site over HTTP:
 
