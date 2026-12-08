@@ -24,6 +24,7 @@
   <script defer src="assets/js/motion.js"></script>
   <script defer src="assets/js/mining-calculator.js"></script>
   <script defer src="assets/js/wallet-releases.js"></script>
+  <script defer src="assets/js/vendor/qrcode-generator.js"></script>
   <script defer src="assets/js/redesign.js"></script>
 </head>
 <body class="redesign" id="top">
@@ -503,6 +504,12 @@
               <code class="donation-value">42AUA5KnPJhenrsTfpteerHdVsrbLx23GTcggTCoUiP4AWTw32X3v3s1U96EGRzKMWQ1yMCsHcQiTPJpcMuv9iPoPDfzfKc</code>
             </li>
           </ul>
+          <template data-donation-qr>
+            <details class="donation-qr">
+              <summary>Scan QR code</summary>
+              <canvas role="img"></canvas>
+            </details>
+          </template>
           <p class="donation-hint" data-donation-variant hidden>Check the bridged token variant when sending USDC on BNB Smart Chain.</p>
           <p class="donation-hint" data-donation-hint hidden>Check and confirm the asset and network before sending. Select the address to copy it.</p>
           <p class="donation-fundraiser">Help fund development and community initiatives. Read about the <a class="donation-campaign" href="https://medium.com/piratechain/the-price-of-centralization-why-pirate-chain-is-building-beyond-centralized-exchanges-fb8a74408825">current fundraiser on Medium</a>.</p>
