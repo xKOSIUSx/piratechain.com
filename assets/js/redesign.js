@@ -136,6 +136,10 @@ function setupDonations() {
   const status = section.querySelector('.donation-status');
   const hint = section.querySelector('[data-donation-hint]');
   const variant = section.querySelector('[data-donation-variant]');
+  const qrTemplate = section.querySelector('[data-donation-qr]');
+  const qrDetails = qrTemplate.content.firstElementChild.cloneNode(true);
+  const qrImage = qrDetails.querySelector('canvas');
+  const qrContext = qrImage.getContext('2d');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let selectedCurrency;
   let activeCopy;
@@ -159,7 +163,7 @@ function setupDonations() {
     value.replaceWith(addressCopy);
     addressCopy.append(value);
     copyAction.hidden = false;
-    addresses.set(asset, { row, ticker, networkName, logo, copyAction, addressCopy });
+    addresses.set(asset, { row, ticker, networkName, logo, value, copyAction, addressCopy });
     let resetLabel;
 
     async function copyAddress() {
@@ -229,6 +233,27 @@ function setupDonations() {
     addCurrency(asset, name, logo);
   }
 
+  function showDonationQr(recipient, description) {
+    if (!qrContext || typeof window.qrcode !== 'function') return;
+
+    const code = window.qrcode(0, 'M');
+    code.addData(recipient.value.textContent.trim());
+    code.make();
+
+    const moduleSize = 6;
+    const quietZone = 4 * moduleSize;
+    const size = code.getModuleCount() * moduleSize + 2 * quietZone;
+    qrImage.width = size;
+    qrImage.height = size;
+    qrImage.setAttribute('aria-label', `${description} donation address QR code`);
+    qrContext.fillStyle = 'white';
+    qrContext.fillRect(0, 0, size, size);
+    qrContext.translate(quietZone, quietZone);
+    code.renderTo2dContext(qrContext, moduleSize);
+
+    recipient.row.append(qrDetails);
+  }
+
   function showAddress() {
     const asset = selectedCurrency;
     const availableNetworks = stablecoinNetworks.get(asset);
@@ -244,12 +269,14 @@ function setupDonations() {
     for (const address of addresses.values()) address.row.hidden = address !== recipient;
     if (!recipient) return;
 
-    const label = `Copy ${describeAddress(asset, recipient.networkName)} donation address`;
+    const description = describeAddress(asset, recipient.networkName);
+    const label = `Copy ${description} donation address`;
     recipient.ticker.textContent = asset;
     recipient.logo.hidden = Boolean(availableNetworks);
     recipient.copyAction.textContent = 'Copy';
     recipient.copyAction.setAttribute('aria-label', label);
     recipient.addressCopy.setAttribute('aria-label', label);
+    showDonationQr(recipient, description);
     if (!reduceMotion.matches && typeof recipient.row.animate === 'function') {
       addressAnimation = recipient.row.animate([
         { opacity: .35, transform: 'translateY(5px)' },
