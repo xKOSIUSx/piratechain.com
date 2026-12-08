@@ -460,8 +460,12 @@ body.redesign { font-size: 1rem; }
   gap: 1.5rem clamp(1.75rem, 4vw, 4rem);
   padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
 }
-.redesign .donation-heading h2 { font-size: clamp(2.4rem, 4vw, 3.8rem); }
-.donation-campaign { color: var(--gold); text-decoration: underline; text-underline-offset: .22em; }
+.redesign .donation-heading h2 {
+  font-size: clamp(2.4rem, 4vw, 3.4rem);
+  text-wrap: balance;
+}
+.donation-summary { max-width: 34ch; margin-top: 1rem; }
+.donation-content { container-type: inline-size; }
 .stablecoin-note {
   padding: 1.05rem 1.25rem;
   border-left: 3px solid var(--gold);
@@ -547,7 +551,7 @@ body.redesign { font-size: 1rem; }
 .currency-label strong { color: var(--gold-hover); margin-inline-end: .3rem; }
 .currency-label small { color: var(--muted); font-size: .875rem; font-weight: 400; }
 .currency-label > .donation-asset-logo { width: 1.6rem; height: 1.6rem; }
-.donation-hint, .donation-fundraiser { margin-top: .75rem; }
+.donation-hint { margin-top: .75rem; }
 .donation-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -620,20 +624,41 @@ body.redesign { font-size: 1rem; }
   background: var(--band);
   text-align: left;
 }
-.donation-qr { margin-top: .75rem; }
-.donation-qr summary {
-  width: fit-content;
-  color: var(--gold-hover);
-  cursor: pointer;
-  font-size: .9rem;
-  font-weight: 650;
+.donation-row:not([hidden]):has(.donation-qr) {
+  display: grid;
+  gap: 1.15rem;
+  padding: clamp(1rem, 2vw, 1.35rem);
+}
+.donation-recipient { min-width: 0; }
+.donation-qr {
+  display: grid;
+  justify-items: center;
+  gap: .55rem;
+  margin: 0;
+  padding-block-start: 1.15rem;
+  border-block-start: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+  text-align: center;
 }
 .donation-qr canvas {
   display: block;
-  width: min(13rem, 100%);
+  width: min(10.5rem, 100%);
   height: auto;
-  margin-top: .65rem;
+  border-radius: .35rem;
   image-rendering: pixelated;
+}
+@container (min-width: 28rem) {
+  .donation-row:not([hidden]):has(.donation-qr) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1.35rem;
+  }
+  .donation-qr {
+    padding: .15rem 0 .15rem 1.35rem;
+    border-block-start: 0;
+    border-inline-start: 1px solid var(--line);
+  }
 }
 .donation-status { color: var(--gold-hover); }
 .donation-status:not(:empty) { margin-top: .65rem; }
