@@ -137,8 +137,8 @@ function setupDonations() {
   const hint = section.querySelector('[data-donation-hint]');
   const variant = section.querySelector('[data-donation-variant]');
   const qrTemplate = section.querySelector('[data-donation-qr]');
-  const qrDetails = qrTemplate.content.firstElementChild.cloneNode(true);
-  const qrImage = qrDetails.querySelector('canvas');
+  const qrFigure = qrTemplate.content.firstElementChild.cloneNode(true);
+  const qrImage = qrFigure.querySelector('canvas');
   const qrContext = qrImage.getContext('2d');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let selectedCurrency;
@@ -162,6 +162,11 @@ function setupDonations() {
     addressCopy.setAttribute('aria-describedby', value.id = `donation-address-${asset.toLowerCase()}`);
     value.replaceWith(addressCopy);
     addressCopy.append(value);
+
+    const recipientDetails = document.createElement('div');
+    recipientDetails.className = 'donation-recipient';
+    recipientDetails.append(row.querySelector('.donation-row-head'), addressCopy);
+    row.append(recipientDetails);
     copyAction.hidden = false;
     addresses.set(asset, { row, ticker, networkName, logo, value, copyAction, addressCopy });
     let resetLabel;
@@ -251,7 +256,7 @@ function setupDonations() {
     qrContext.translate(quietZone, quietZone);
     code.renderTo2dContext(qrContext, moduleSize);
 
-    recipient.row.append(qrDetails);
+    recipient.row.append(qrFigure);
   }
 
   function showAddress() {
